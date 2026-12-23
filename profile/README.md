@@ -8,7 +8,7 @@ We develop geometric and machine learning methods for understanding the dynamics
 
 **[RVGP](https://github.com/Dynamics-of-Neural-Systems-Lab/RVGP)**: Gaussian processes for vector fields on curved surfaces and other manifolds. It reconstructs fields from sparse samples and smooths noisy ones while preserving their singularities. Includes an EEG example. *[ICLR 2024](https://openreview.net/forum?id=YEPlTU5mZC)*
 
-**[CDC-FM](https://github.com/Dynamics-of-Neural-Systems-Lab/cdc-fm)**: Carré du Champ Flow Matching, a generative modelling method that uses the geometry of the training data to better balance sample quality and generalisation when data is limited. Includes experiments on images and single-cell trajectories. *[ICLR 2026](https://iclr.cc/virtual/2026/poster/10007299)* · [arXiv](https://arxiv.org/abs/2510.05930)
+**[CDC-FM](https://github.com/Dynamics-of-Neural-Systems-Lab/cdc-fm)**: Carré du Champ Flow Matching, a generative modelling method that uses the geometry of the training data to better balance sample quality and generalisation when data is limited. Includes experiments on images and single-cell trajectories. *[ICLR 2026](https://iclr.cc/virtual/2026/poster/10007299)*
 
 **[geometric_clustering](https://github.com/Dynamics-of-Neural-Systems-Lab/geometric_clustering)**: Finds communities in graphs at multiple scales, using a notion of curvature based on diffusion. Works with any undirected NetworkX graph. *[Nature Communications, 2021](https://doi.org/10.1038/s41467-021-24884-1)*
 

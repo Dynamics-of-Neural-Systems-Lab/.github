@@ -4,7 +4,7 @@ We develop geometric and machine learning methods for understanding the dynamics
 
 **[MARBLE](https://github.com/Dynamics-of-Neural-Systems-Lab/MARBLE)**: Finds interpretable latent representations of dynamical systems using geometric deep learning. Use it to interpret neural recordings, decode task variables, or compare dynamics across animals. Includes examples on recurrent neural networks and on macaque and rat recordings. *[Nature Methods, 2025](https://doi.org/10.1038/s41592-024-02582-2)* · [Documentation](https://dynamics-of-neural-systems-lab.github.io/MARBLE/)
 
-**[LiftPose3D]
+**[LiftPose3D](https://github.com/NeLy-EPFL/LiftPose3D)**: Reconstructs 3D animal poses from 2D poses seen by a single camera using deep learning, avoiding the need for elaborate multi-camera setups. Includes examples on flies, mice and macaques. *[Nature Methods, 2021](https://doi.org/10.1038/s41592-021-01226-z)*
 
 **[RVGP](https://github.com/Dynamics-of-Neural-Systems-Lab/RVGP)**: Gaussian processes for vector fields on curved surfaces and other manifolds. It reconstructs fields from sparse samples and smooths noisy ones while preserving their singularities. Includes an EEG example. *[ICLR 2024](https://openreview.net/forum?id=YEPlTU5mZC)*
 
